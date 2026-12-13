@@ -729,3 +729,16 @@ html { scroll-padding-top: 64px; }
 .capture .film-head h2, .capture .film-head .eyebrow { text-shadow: 0 2px 18px rgba(0,0,0,.85), 0 1px 3px rgba(0,0,0,.9); }
 .capture .film-head h2 span { color: rgba(238,240,243,.78); }
 @media (max-width: 760px) { .capture .film-shade { background: linear-gradient(180deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,.55) 24%, rgba(0,0,0,0) 36%, rgba(0,0,0,0) 52%, #000 72%); } }
+
+/* simulation result: a short, centred proof card (SIMULATED) */
+.sim-result { max-width: 760px; margin: 56px auto 0; padding: clamp(28px, 4vw, 44px) clamp(22px, 4vw, 48px); background: var(--surface-2); border-top: 2px solid var(--iodine); text-align: center; }
+.sim-result .eyebrow { margin-bottom: 14px; }
+.sim-result .status { margin-left: 8px; }
+.sim-result h3 { font-size: clamp(1.4rem, 1.1rem + 1.2vw, 2rem); font-weight: 540; letter-spacing: -.02em; line-height: 1.15; margin: 0 0 .6em; }
+.sim-result p { margin: 0 auto 1em; max-width: 60ch; color: rgba(238,240,243,.82); font-size: var(--step-body); line-height: 1.5; }
+.sim-result p.small { font-size: var(--step-small); color: var(--muted); max-width: none; }
+.sim-result .sim-link { display: inline-block; margin-top: 6px; color: var(--ink); font-weight: 560; text-underline-offset: 4px; }
+.sim-result .sim-link:hover { color: var(--iodine); }
+.sim-wrap { padding: 0 var(--m) clamp(90px, 12vw, 160px); }
+.sim-wrap .sim-result { margin-top: 0; }
+@media (max-width: 760px) { .sim-result .status { display: table; margin: 10px auto 0; } }

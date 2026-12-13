@@ -201,8 +201,16 @@
         <li data-reveal><h3>Lidar</h3><p>A rendezvous lidar ranges the customer from about 1.2 km, then measures its full 3-D pose from 35 m down to 1.6 m, in sunlight or darkness.</p></li>
         <li data-reveal><h3>Cameras</h3><p>Narrow and wide stereo cameras, a thermal camera and an LED light for eclipse cover the far approach and the last 1.6 m, where the lidar is too close to see. There, close-range vision software adds a second pose.</p></li>
         <li data-reveal><h3>Two answers must agree</h3><p>One solver fits the launch ring’s ellipse in the camera image; another matches the satellite’s 3-D shape in the lidar data. If they disagree, Jagora holds or backs off.</p></li>
-        <li data-reveal><h3>Simulated in Easley</h3><p>Approaches are flown in Easley’s simulation hundreds of times at a stretch, with random lighting and injected sensor failures. In the runs so far the tug caught every failure and never touched the customer unsafely. Lab tests come later.</p></li>
+        <li data-reveal><h3>Simulated in Easley</h3><p>Approaches are flown in Easley’s simulation, with random lighting and injected sensor failures. With realistic sensor errors, no run touched the customer unsafely. Lab tests come later.</p></li>
       </ol>
+      <aside class="sim-result" aria-labelledby="sim-h" data-reveal>
+      <p class="eyebrow">Hardening test in Easley <span class="status">Simulated</span></p>
+      <h3 id="sim-h">800,000 simulated approaches</h3>
+      <p>I flew Anya through 800,000 simulated approaches in Easley, from 250 m out to contact, with sensors made worse on purpose and failures thrown in.</p>
+      <p>With realistic sensor errors, Anya captured 99.94% of clean runs with no unsafe contact. When it is unsure, the tug stops or backs away instead of guessing.</p>
+      <p class="small">Every number here comes from a computer simulation, not a test of hardware.</p>
+      <a class="sim-link" href="https://easley.umanahsystems.com/wiki?page=hardening-2026-12" target="_blank" rel="noopener">Read the full report</a>
+    </aside>
     </div>
   </section>
   <!-- Four jobs, as moving diagrams -->
